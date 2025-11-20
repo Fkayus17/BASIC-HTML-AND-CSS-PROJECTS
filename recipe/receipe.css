@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #fffaf4;
+  color: #333;
+  padding: 20px;
+}
+
+header {
+  background-color: rgb(119, 20, 119);
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+main section {
+  background-color: white;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: rgb(119, 20, 119);
+  font-size: 1.4em;
+  margin-bottom: 10px;
+}
+
+main p {
+  color: rgb(119, 20, 119);
+  font-style: italic;
+}
+
+img {
+  display: block;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+ul {
+  padding-left: 20px;
+  list-style-type: square;
+  margin-bottom: 10px;
+}
+
+li {
+  margin-bottom: 4px;
+}
+
+a {
+  display: inline-block;
+  font-weight: bold;
+  padding: 5px;
+  color: white;
+  border-radius: 3px;
+  text-decoration: none;
+  background-color: rgb(119, 20, 119);
+  transition: background-color 0.3s ease;
+}
+
+a:hover {
+  background-color: rgb(253, 68, 253);
+}
+
+footer {
+  text-align: center;
+  font-size: 0.9em;
+  color: #777;
+  margin-top: 30px;
+}
